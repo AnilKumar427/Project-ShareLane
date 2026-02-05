@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="tests.Testing">
+        <methods>
+          <include name="TestCase005_AccountCreated"/>
+          <include name="TestCase009_Cart"/>
+          <include name="TestCase006_Login"/>
+          <include name="TestCase010_CreditCard"/>
+          <include name="TestCase004_Signup"/>
+          <include name="TestCase008_AddToCart"/>
+          <include name="captureScreenshotAfterEachTest"/>
+          <include name="TestCase001_Landing"/>
+          <include name="tearDownSuite"/>
+          <include name="TestCase002_Main"/>
+          <include name="TestCase007_Search"/>
+          <include name="TestCase003_ZipCode"/>
+          <include name="TestCase011_Payment"/>
+          <include name="setUpSuite"/>
+          <include name="init"/>
+        </methods>
+      </class> <!-- tests.Testing -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

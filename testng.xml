@@ -1,0 +1,7 @@
+<suite name="LandingSuite">
+	<test name="LandingTest">
+		<classes>
+			<class name="tests.Testing" />
+		</classes>
+	</test>
+</suite>
